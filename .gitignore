@@ -1,6 +1,19 @@
-﻿__pycache__/
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
 .ipynb_checkpoints/
-.venv/
+*-checkpoint.ipynb
+
+# Virtual environments
 venv/
+.venv/
+env/
+
+# VS Code & OS
 .vscode/
-*.pyc
+.DS_Store
+Thumbs.db
